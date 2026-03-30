@@ -5,6 +5,7 @@ import AdminPanel from "./components/AdminPanel";
 import Footer from "./components/Footer";
 import HeroSection from "./components/HeroSection";
 import HowToJoinSection from "./components/HowToJoinSection";
+import MusicPlayer from "./components/MusicPlayer";
 import Navbar from "./components/Navbar";
 import RulesSection from "./components/RulesSection";
 import ServerInfoBar from "./components/ServerInfoBar";
@@ -157,6 +158,7 @@ export default function App() {
       </main>
       <Footer serverInfo={serverInfoQuery.data?.[0]} />
       <AdminPanel />
+      <MusicPlayer />
       <Toaster />
     </div>
   );
